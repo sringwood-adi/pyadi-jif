@@ -4,6 +4,7 @@ from typing import Dict, Literal, Type, Union, overload
 
 from adijif.clocks.ad9523 import ad9523_1
 from adijif.clocks.ad9528 import ad9528
+from adijif.clocks.ad9542 import ad9542
 from adijif.clocks.ad9545 import ad9545
 from adijif.clocks.clock import clock
 from adijif.clocks.hmc7044 import hmc7044
@@ -74,7 +75,15 @@ COMPONENT_REGISTRY: Dict[str, Dict[str, ComponentType]] = {
     },
     "clock": {
         cls.__name__.lower(): cls
-        for cls in (ad9523_1, ad9528, ad9545, hmc7044, ltc6952, ltc6953)
+        for cls in (
+            ad9523_1,
+            ad9528,
+            ad9542,
+            ad9545,
+            hmc7044,
+            ltc6952,
+            ltc6953,
+        )
     },
     "fpga": {cls.__name__.lower(): cls for cls in (xilinx, xilinx_bf)},
     "pll": {cls.__name__.lower(): cls for cls in (adf4030, adf4371, adf4378, adf4382)},

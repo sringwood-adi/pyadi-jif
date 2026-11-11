@@ -20,7 +20,7 @@ log.setLevel(logging.ERROR)
 
 # Parse parts and options to skip
 options_to_skip = ["list_references_available", "d_syspulse"]
-parts_to_ignore = ["ad9545", "ad9523_1"]
+parts_to_ignore = ["ad9542", "ad9545", "ad9523_1"]
 sp = [p for p in sp if p not in parts_to_ignore]
 sp = [p for p in sp if p != "hmc7044"]
 sp.insert(0, "hmc7044")

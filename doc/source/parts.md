@@ -16,6 +16,7 @@
 
 - [AD9523-1](#adijif-clocks-ad9523)
 - [AD9528](#adijif-clocks-ad9528)
+- [AD9542](#adijif-clocks-ad9542)
 - [AD9545](#adijif-clocks-ad9545)
 - [HMC7044](#adijif-clocks-hmc7044)
 - [LTC6952](#adijif-clocks-ltc6952)

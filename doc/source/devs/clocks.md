@@ -79,6 +79,19 @@ AD9528 clock tree
 
 ```
 
+(adijif-clocks-ad9542)=
+## AD9542
+
+Reduced-feature AD9545 variant: 4 references (2 kHz to 750 MHz), 10
+outputs (6 on Channel 0, 4 on Channel 1) up to 500 MHz.
+
+```{eval-rst}
+.. automodule:: adijif.clocks.ad9542
+   :members:
+   :show-inheritance:
+
+```
+
 (adijif-clocks-ad9545)=
 ## AD9545
 

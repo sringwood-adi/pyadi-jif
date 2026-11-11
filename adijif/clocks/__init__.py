@@ -3,6 +3,7 @@
 supported_parts = [
     "ad9523_1",
     "ad9528",
+    "ad9542",
     "ad9545",
     "hmc7044",
     "ltc6952",

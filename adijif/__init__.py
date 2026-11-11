@@ -8,6 +8,7 @@ import adijif.solvers
 import adijif.utils
 from adijif.clocks.ad9523 import ad9523_1
 from adijif.clocks.ad9528 import ad9528
+from adijif.clocks.ad9542 import ad9542
 from adijif.clocks.ad9545 import ad9545
 from adijif.clocks.hmc7044 import hmc7044
 from adijif.clocks.ltc6952 import ltc6952
@@ -76,6 +77,7 @@ ADRV9371_RX = adrv9371_rx
 ADRV9371_TX = adrv9371_tx
 AD9523_1 = ad9523_1
 AD9528 = ad9528
+AD9542 = ad9542
 AD9545 = ad9545
 HMC7044 = hmc7044
 LTC6952 = ltc6952

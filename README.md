@@ -57,6 +57,7 @@ See the [Tools Documentation](https://analogdevicesinc.github.io/pyadi-jif/tools
 [Documentation](https://analogdevicesinc.github.io/pyadi-jif)
 
 PLL models include ADF4030, ADF4371, ADF4378, and ADF4382 (`adijif.plls`).
+Clock chip models include AD9523-1, AD9528, AD9542, AD9545, HMC7044, LTC6952 and LTC6953 (`adijif.clocks`).
 
 
 ## License

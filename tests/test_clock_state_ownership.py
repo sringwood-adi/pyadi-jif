@@ -4,7 +4,7 @@ import pytest
 
 from adijif.registry import get_component_class
 
-CLOCKS = ["ad9523_1", "ad9528", "ad9545", "hmc7044", "ltc6952", "ltc6953"]
+CLOCKS = ["ad9523_1", "ad9528", "ad9542", "ad9545", "hmc7044", "ltc6952", "ltc6953"]
 
 
 @pytest.mark.parametrize("name", CLOCKS)
