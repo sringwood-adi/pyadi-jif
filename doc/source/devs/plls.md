@@ -16,6 +16,14 @@
    :show-inheritance:
 ```
 
+(adijif-plls-adf4378)=
+## ADF4378
+```{eval-rst}
+.. automodule:: adijif.plls.adf4378
+   :members:
+   :show-inheritance:
+```
+
 (adijif-plls-adf4382)=
 ## ADF4382
 ```{eval-rst}

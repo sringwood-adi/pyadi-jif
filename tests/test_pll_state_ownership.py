@@ -13,6 +13,10 @@ SETTER_CASES = [
     ("adf4371", "t", [0, 1]),
     ("adf4371", "rf_div", [1, 2]),
     ("adf4371", "mode", ["integer", "fractional"]),
+    ("adf4378", "d", [1, 2]),
+    ("adf4378", "r", [1, 2]),
+    ("adf4378", "o", [1, 2]),
+    ("adf4378", "n", [4, 5]),
     ("adf4382", "d", [1, 2]),
     ("adf4382", "r", [1, 2]),
     ("adf4382", "o", [1, 2]),
@@ -34,7 +38,7 @@ def test_pll_setters_copy_mutable_selections(name, attribute, selection):
     assert getattr(pll, attribute) == expected
 
 
-@pytest.mark.parametrize("name", ["adf4030", "adf4371", "adf4382"])
+@pytest.mark.parametrize("name", ["adf4030", "adf4371", "adf4378", "adf4382"])
 def test_pll_instances_isolate_private_mutable_defaults(name):
     """Each PLL instance must own its mutable runtime defaults."""
     pll_type = get_component_class("pll", name)

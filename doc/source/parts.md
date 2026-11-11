@@ -25,4 +25,5 @@
 
 - [ADF4030](#adijif-plls-adf4030)
 - [ADF4371](#adijif-plls-adf4371)
+- [ADF4378](#adijif-plls-adf4378)
 - [ADF4382](#adijif-plls-adf4382)

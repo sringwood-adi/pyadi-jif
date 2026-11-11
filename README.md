@@ -56,6 +56,8 @@ See the [Tools Documentation](https://analogdevicesinc.github.io/pyadi-jif/tools
 
 [Documentation](https://analogdevicesinc.github.io/pyadi-jif)
 
+PLL models include ADF4030, ADF4371, ADF4378, and ADF4382 (`adijif.plls`).
+
 
 ## License
 
